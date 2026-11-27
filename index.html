@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102B46">
+<meta name="description" content="ASSIKI TRANSPORT - Réservez vos billets de voyage en ligne.">
+
+<title>ASSIKI TRANSPORT | Voyagez en toute confiance</title>
+
+<style>
+:root {
+  --primary: #102B46;
+  --secondary: #183D5B;
+  --accent: #F49B32;
+  --light: #F4F7FA;
+  --white: #FFFFFF;
+  --text: #263445;
+  --muted: #718096;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(9,29,48,.95), rgba(9,29,48,.55)),
+    url("https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1800&q=85");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tagline {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.12;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #E1E8EF;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--primary);
+  padding: 15px 27px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* SECTIONS */
+
+section:not(.hero) {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  color: var(--primary);
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+/* DESTINATIONS */
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.destination-card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+  border-bottom: 4px solid var(--accent);
+}
+
+.destination-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.destination-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* RESERVATION */
+
+.reservation {
+  background: white;
+}
+
+.booking-box {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  background: var(--light);
+  border-radius: 12px;
+}
+
+.booking-box p {
+  color: var(--muted);
+  text-align: center;
+}
+
+/* CONTACT */
+
+.contact-box {
+  background: var(--primary);
+  color: white;
+  padding: 45px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.contact-box h2 {
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  color: #DCE6EF;
+}
+
+/* FOOTER */
+
+footer {
+  background: #091D30;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  header {
+    padding: 15px 5%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 75px 7%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  section:not(.hero) {
+    padding: 55px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .contact-box {
+    padding: 30px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ASSIKI <span>TRANSPORT</span></div>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#reservation">Réservation</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+  <div class="hero-content">
+    <div class="tagline">VOTRE VOYAGE, NOTRE PRIORITÉ</div>
+
+    <h1>Voyagez en toute tranquillité.</h1>
+
+    <p>
+      Découvrez nos destinations, consultez nos tarifs
+      et réservez votre billet en toute simplicité.
+    </p>
+
+    <a href="#reservation" class="btn">
+      Réserver un billet →
+    </a>
+  </div>
+</section>
+
+<section id="destinations">
+  <div class="section-heading">
+    <h2>Nos destinations</h2>
+    <p>Découvrez les destinations proposées par ASSIKI TRANSPORT.</p>
+  </div>
+
+  <div class="destination-grid" id="destination-list">
+    <div class="destination-card">
+      <h3>Destinations à venir</h3>
+      <p>Nos itinéraires seront bientôt disponibles.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reservation" id="reservation">
+  <div class="section-heading">
+    <h2>Réservez votre voyage</h2>
+    <p>Votre prochain voyage commence ici.</p>
+  </div>
+
+  <div class="booking-box" id="booking-area">
+    <p>Le module de réservation sera bientôt disponible.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-box">
+    <h2>Besoin d'informations ?</h2>
+    <p>ASSIKI TRANSPORT est à votre écoute.</p>
+    <p>Contactez notre service clientèle.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 ASSIKI TRANSPORT. Tous droits réservés.</p>
+  <p>Voyagez simplement, voyagez sereinement.</p>
+</footer>
+
+</body>
+</html>
