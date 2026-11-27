@@ -1,0 +1,13 @@
+
+{
+  "name": "ASSIKI TRANSPORT",
+  "short_name": "ASSIKI",
+  "description": "Application officielle de réservation et de gestion des voyages ASSIKI TRANSPORT.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F7FA",
+  "theme_color": "#102B46",
+  "lang": "fr"
+}
