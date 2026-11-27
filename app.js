@@ -3,6 +3,18 @@
 // ASSIKI TRANSPORT - APPLICATION
 // ======================================
 
+// CONFIGURATION SUPABASE
+const SUPABASE_URL = "https://xckucvadiflhoaryxuvw.supabase.co
+
+";
+const SUPABASE_ANON_KEY ="sb_publishable_drOEtreet2YY2r4cRNIRQg_k49KK8m_";
+
+// Connexion à Supabase
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_ANON_KEY
+);
+
 const destinations = [
   {
     ville: "Destination 1",
